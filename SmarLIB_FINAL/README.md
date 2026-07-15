@@ -20,13 +20,6 @@
 
 > Developed as a multidisciplinary engineering project combining Artificial Intelligence, Computer Vision, Embedded Systems, Backend Development, and Full-Stack Web Technologies.
 
----
-
-## 🎥 Demo
-
-📹 **Demo Video**
-
-> *(Add your YouTube or Google Drive demo link here)*
 
 ---
 
@@ -412,8 +405,8 @@ Perhaps the biggest takeaway was that building a reliable AI application is not 
 
 | Team Member | Contribution |
 |--------------|-------------|
-| **Yug Patel** | YOLO model development, ESP32, RFID integration, AI pipeline, system debugging |
-| **Rahi** | OCR pipeline, Flask backend, OpenCV preprocessing, backend integration |
+| **Yug Patel** | ESP32, RFID integration, AI pipeline, OCR pipeline, system debugging |
+| **Rahi** | YOLO model development, Flask backend, OpenCV preprocessing, backend integration |
 | **Yashvi** | UI/UX design, project documentation, reports, knowledge product |
 | **Harsh** | Database design and management |
 
